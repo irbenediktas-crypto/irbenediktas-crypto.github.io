@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="lt">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Kompetencijos - Mano CV</title>
+  <meta name="author" content="Benediktas Iršėnas">
+
+  <!-- Favicons -->
+  <link href="assets/img/linux.jpg" rel="icon">
+  <link href="assets/img/linux-icon.jpg" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main & Custom CSS Files -->
+  
+  <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+
+
+<body class="competencies">
+
+  <header id="header" class="header d-flex align-items-center light-background sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Pagrindinis</a></li>
+          <li><a href="about.html">Apie mane</a></li>
+          <li><a href="competencies.html" class="active">Kompetencijos</a></li>
+          <li><a href="resume.html">Patirtis</a></li>
+          <li><a href="services.html">Paslaugos</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Kontaktai</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="header-social-links">
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Kompetencijų pažangos modulis (LD10) -->
+    <section id="competencies" class="competencies section">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Kompetencijų pažanga</h2>
+          <p>Inžinerinių ir programavimo kompetencijų progreso lenta, patirties taškai (XP) bei įgūdžių statistika.</p>
+        </div>
+
+        <!-- Patirties taškų, lygio ir rango sritis (350 XP => 4 lygis: Profesionalas) -->
+        <div class="xp-status-grid">
+          <div class="xp-card xp-card--total">
+            <div class="xp-card__icon"><i class="bi bi-star-fill"></i></div>
+            <div class="xp-card__body">
+              <span class="xp-card__label">Bendras XP</span>
+              <strong class="xp-card__value">350 XP</strong>
+            </div>
+          </div>
+
+          <div class="xp-card xp-card--level">
+            <div class="xp-card__icon"><i class="bi bi-bar-chart-fill"></i></div>
+            <div class="xp-card__body">
+              <span class="xp-card__label">Lygis</span>
+              <strong class="xp-card__value">4</strong>
+            </div>
+          </div>
+
+          <div class="xp-card xp-card--rank">
+            <div class="xp-card__icon"><i class="bi bi-trophy-fill"></i></div>
+            <div class="xp-card__body">
+              <span class="xp-card__label">Rangas</span>
+              <strong class="xp-card__value">Profesionalas</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progreso juosta iki kito lygio -->
+        <div class="xp-progress-box">
+          <div class="xp-progress-box__header">
+            <span class="xp-progress-box__title">Progresas iki kito lygio</span>
+            <span class="xp-progress-box__percent">70%</span>
+          </div>
+          <div class="xp-progress-track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+            <div class="xp-progress-fill" style="width: 70%;"></div>
+          </div>
+        </div>
+
+        <!-- Įgūdžių statistikos sritis -->
+        <div class="skill-stats-bar">
+          <div class="skill-stat-item">
+            <i class="bi bi-code-slash"></i>
+            <span>Įgūdžiai:</span>
+            <strong>8</strong>
+          </div>
+          <div class="skill-stat-item">
+            <i class="bi bi-check-circle"></i>
+            <span>Atlikta:</span>
+            <strong>4</strong>
+          </div>
+          <div class="skill-stat-item">
+            <i class="bi bi-pie-chart"></i>
+            <span>Procentas:</span>
+            <strong>50%</strong>
+          </div>
+        </div>
+
+        <!-- Įgūdžių progreso lenta (Skill Kanban) -->
+        <div class="kanban-board">
+
+          <!-- Kategorija 1: Planuojama -->
+          <div class="kanban-column kanban-column--planned">
+            <div class="kanban-column__header">
+              <i class="bi bi-calendar-event"></i>
+              <h3>Planuojama</h3>
+              <span class="kanban-column__count">2</span>
+            </div>
+
+            <div class="kanban-cards">
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-robot"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>ROS 2 robotika</h4>
+                  <span class="skill-badge skill-badge--planned">Būsena: Planuojama</span>
+                  <span class="skill-xp">XP: 40</span>
+                </div>
+              </article>
+
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-cpu"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>FPGA sistemų projektavimas</h4>
+                  <span class="skill-badge skill-badge--planned">Būsena: Planuojama</span>
+                  <span class="skill-xp">XP: 30</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Kategorija 2: Mokomasi -->
+          <div class="kanban-column kanban-column--learning">
+            <div class="kanban-column__header">
+              <i class="bi bi-book"></i>
+              <h3>Mokomasi</h3>
+              <span class="kanban-column__count">2</span>
+            </div>
+
+            <div class="kanban-cards">
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-filetype-js"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>JavaScript sąsajos</h4>
+                  <span class="skill-badge skill-badge--learning">Būsena: Mokomasi</span>
+                  <span class="skill-xp">XP: 50</span>
+                </div>
+              </article>
+
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-diagram-3"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>Simulink valdymo sistemos</h4>
+                  <span class="skill-badge skill-badge--learning">Būsena: Mokomasi</span>
+                  <span class="skill-xp">XP: 40</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Kategorija 3: Atlikta -->
+          <div class="kanban-column kanban-column--done">
+            <div class="kanban-column__header">
+              <i class="bi bi-check2-circle"></i>
+              <h3>Atlikta</h3>
+              <span class="kanban-column__count">4</span>
+            </div>
+
+            <div class="kanban-cards">
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-graph-up"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>MatLab modeliavimas</h4>
+                  <span class="skill-badge skill-badge--done">Būsena: Atlikta</span>
+                  <span class="skill-xp">XP: 70</span>
+                </div>
+              </article>
+
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-bezier2"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>AutoCAD brėžiniai</h4>
+                  <span class="skill-badge skill-badge--done">Būsena: Atlikta</span>
+                  <span class="skill-xp">XP: 50</span>
+                </div>
+              </article>
+
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-motherboard"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>KiCad PCB dizainas</h4>
+                  <span class="skill-badge skill-badge--done">Būsena: Atlikta</span>
+                  <span class="skill-xp">XP: 40</span>
+                </div>
+              </article>
+
+              <article class="skill-kanban-card">
+                <div class="skill-kanban-card__icon"><i class="bi bi-git"></i></div>
+                <div class="skill-kanban-card__content">
+                  <h4>Git &amp; GitHub darbo eiga</h4>
+                  <span class="skill-badge skill-badge--done">Būsena: Atlikta</span>
+                  <span class="skill-xp">XP: 30</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="copyright text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Mano CV</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
+</body>
+
+</html>
