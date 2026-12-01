@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
       el.style.display = "none";
     });
 
-    // Mygtukas „Siųsti“
+   
     let submitBtn = form.querySelector('button[type="submit"]');
     if (!submitBtn) {
       submitBtn = document.createElement("button");
@@ -157,7 +157,7 @@ document.addEventListener("DOMContentLoaded", () => {
     submitBtn.textContent = "Siųsti";
     submitBtn.disabled = true;
 
-    // Mygtukas „Išvalyti“ (Papildoma užduotis 3.a)
+   
     let clearBtn = form.querySelector("#clear-form-btn");
     if (!clearBtn) {
       clearBtn = document.createElement("button");
@@ -168,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
       submitBtn.insertAdjacentElement("afterend", clearBtn);
     }
 
-    // Rezultatų ir vidurkio blokas po forma (Privaloma užduotis 4.d ir 5)
+  
     let resultBox = form.parentElement.querySelector("#custom-form-result");
     if (!resultBox) {
       resultBox = document.createElement("div");
@@ -206,7 +206,7 @@ document.addEventListener("DOMContentLoaded", () => {
     resultBox,
   } = ensureFormStructure();
 
-  // Validacijos pagalbinės funkcijos (Papildoma užduotis 1)
+ 
   const lettersOnlyRegex = /^[A-Za-zĄČĘĖĮŠŲŪŽąčęėįšųūž]+$/;
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -248,8 +248,8 @@ document.addEventListener("DOMContentLoaded", () => {
     
     digits = digits.slice(0, 12);
 
-    const country = digits.slice(0, 3); // 370
-    const rest = digits.slice(3); // iki 9 skaitmenų (6xxxxxxxx)
+    const country = digits.slice(0, 3); 
+    const rest = digits.slice(3); 
 
     if (rest.length === 0) {
       return `+${country}`;
@@ -257,8 +257,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     
     const normalizedRest = "6" + rest.slice(1).replace(/\D/g, "");
-    const part1 = normalizedRest.slice(0, 3); // 6xx
-    const part2 = normalizedRest.slice(3, 8); // xxxxx
+    const part1 = normalizedRest.slice(0, 3); 
+    const part2 = normalizedRest.slice(3, 8); 
 
     let formatted = `+${country} ${part1}`;
     if (part2.length > 0) {
@@ -347,7 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
     submitBtn.disabled = !allValid;
   };
 
-  // Realaus laiko įvykių klausytojai
+  
   nameField.input.addEventListener("input", () => {
     validateName(nameField, "Vardas", true);
     updateSubmitButtonState();
@@ -471,7 +471,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const STORAGE_KEY = "cv_competencies_ld12_v1";
   const STATUSES = ["Planuojama", "Mokomasi", "Atlikta"];
 
-  // 8 įgūdžiai iš jūsų competencies.html (20-80 XP; bendra suma = 350 XP >= 300 XP)
+ 
   const initialSkills = [
     { id: "ros2", title: "ROS 2 robotika", status: "Planuojama", xp: 40, icon: "bi-robot" },
     { id: "fpga", title: "FPGA sistemų projektavimas", status: "Planuojama", xp: 30, icon: "bi-cpu" },
@@ -485,7 +485,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   let skills = [];
 
-  // Papildoma užduotis: būsenų išsaugojimas ir atkūrimas per localStorage
+  
   function saveStatuses() {
     const map = {};
     skills.forEach((skill) => {
@@ -508,7 +508,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // Privaloma užduotis 3.b: lygio ir rango nustatymas pagal lentelę
+ 
   function getLevelData(xp) {
     if (xp < 50) return { level: 1, rank: "Pradedantysis", min: 0, max: 50, isMax: false };
     if (xp < 150) return { level: 2, rank: "Praktikantas", min: 50, max: 150, isMax: false };
@@ -516,7 +516,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return { level: 4, rank: "Profesionalas", min: 300, max: 300, isMax: true };
   }
 
-  // Privaloma užduotis 1 & 2: kortelių generavimas ir būsenos keitimas
+  
   function renderSkillCards() {
     const containers = {
       Planuojama: section.querySelector(".kanban-column--planned .kanban-cards"),
@@ -584,7 +584,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (doneCount) doneCount.textContent = String(counts.Atlikta);
   }
 
-  // Privaloma užduotis 3, 4 & 5: XP, lygis, rangas, progreso juosta ir statistika
+ 
   function updateSummaryAndProgress() {
     const doneSkills = skills.filter((s) => s.status === "Atlikta");
     const totalXp = doneSkills.reduce((sum, s) => sum + s.xp, 0);
